@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chess &amp; Checkers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+<header>
+  <div class="logo">♞ Chess &amp; Checkers</div>
+  <nav id="nav">
+    <button data-v="home" data-t="home"></button>
+    <button data-v="chess" data-t="chess"></button>
+    <button data-v="checkers" data-t="checkers"></button>
+    <button data-v="rules" data-t="rules"></button>
+    <button data-v="results" data-t="results"></button>
+    <button data-v="settings" data-t="settings"></button>
+  </nav>
+  <div class="tools">
+    <select id="lg" aria-label="Language"><option value="0">UZ</option><option value="1">RU</option><option value="2">EN</option></select>
+    <button id="bt" aria-label="Theme">☾</button>
+    <button id="bs" aria-label="Sound">🔊</button>
+  </div>
+</header>
+<main>
+  <section id="home" class="view on">
+    <div class="hero"><h1>Chess &amp; Checkers</h1><p data-t="tag"></p></div>
+    <div class="cards">
+      <button class="card" data-g="chess"><span class="big">♞︎</span><h2 data-t="chess"></h2><p data-t="cdc"></p><b data-t="play"></b></button>
+      <button class="card" data-g="checkers"><span class="big"><i class="ck w"></i><i class="ck b"></i></span><h2 data-t="checkers"></h2><p data-t="cdk"></p><b data-t="play"></b></button>
+    </div>
+  </section>
+
+  <section id="game" class="view">
+    <div class="gw">
+      <div class="boardbox">
+        <div class="clk" id="ck-b"><span data-t="black"></span><b id="cb">00:00</b></div>
+        <div id="board" class="board"></div>
+        <div class="clk" id="ck-w"><span data-t="white"></span><b id="cw">00:00</b></div>
+      </div>
+      <aside class="side">
+        <h2 id="gt"></h2>
+        <p id="variant" class="mut"></p>
+        <div id="status" class="status"></div>
+        <div class="row"><label data-t="mode"></label>
+          <select id="mode"><option value="pvc" data-t="pvc"></option><option value="pvp" data-t="pvp"></option></select></div>
+        <div class="row" id="lvlrow"><label data-t="level"></label>
+          <select id="lvl"><option value="1" data-t="easy"></option><option value="2" data-t="medium"></option><option value="3" data-t="hard"></option></select></div>
+        <div class="row"><label data-t="time"></label>
+          <select id="tm"><option value="3"></option><option value="5"></option><option value="10"></option><option value="15"></option><option value="30"></option></select></div>
+        <div class="btns"><button id="rs" class="pri" data-t="restart"></button><button id="un" data-t="undo"></button></div>
+        <div class="stats"><div><span data-t="score"></span><b id="score">0 : 0</b></div><div><span data-t="count"></span><b id="cnt">0</b></div></div>
+        <h3 data-t="history"></h3>
+        <div id="hist" class="hist"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="rules" class="view"><div class="panel" id="rl"></div></section>
+  <section id="results" class="view"><div class="panel" id="rs-list"></div></section>
+  <section id="settings" class="view"><div class="panel"><h2 data-t="settings"></h2><div id="set"></div></div></section>
+</main>
+<div id="modal" class="modal"><div class="mb" id="mb"></div></div>
+<script src="app.js"></script>
+</body>
+</html>
